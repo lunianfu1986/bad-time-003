@@ -1,0 +1,21 @@
+# robots.txt for Bad Time Simulator
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://bad-time-simulator-nextjs.vercel.app/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 0
+
+# Google bot specific
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+
+# Bing bot specific
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
